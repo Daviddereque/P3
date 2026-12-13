@@ -34,9 +34,10 @@ Ejercicios básicos
 
     A partir del retardo detectado:
 
-    \[
-    F_0 = \frac{1}{T_0} = \frac{1}{0,00340} \approx 294,1\ \text{Hz}
-    \]
+    $$
+    F_0 = \frac{1}{T_0} = \frac{1}{0.00340}
+    \approx 294.1\ \text{Hz}
+    $$
 
     El período de referencia es de aproximadamente 3,36 ms, por lo que la estimación obtenida es muy próxima al valor de referencia.
 
@@ -157,7 +158,7 @@ Ejercicios básicos
     | 0.48 | 87.61 % |
     | 0.50 | 87.21 % |
     | 0.55 | 86.41 % |
-|    0.60 | 84.09 % |
+    | 0.60 | 84.09 % |
 
     **Resultados de la mejor configuración (umbral 0.47)**
 
@@ -189,7 +190,7 @@ Ejercicios de ampliación
 
   Se ha añadido el argumento `-m, --rmaxnorm FLOAT` al programa `get_pitch`, que permite modificar desde la línea de comandos el umbral utilizado para la decisión sonoro/sordo.
 
-  El valor predeterminado es 0.5. Tras evaluar diferentes umbrales sobre `pitch_db/train`, se ha seleccionado 0.47 como mejor valor de los probados.
+  El valor predeterminado es 0.47. Tras evaluar diferentes umbrales sobre `pitch_db/train`, se ha seleccionado 0.47 como mejor valor de los probados.
 
   Ejemplo de ejecución:
 
