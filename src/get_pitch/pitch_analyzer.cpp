@@ -35,9 +35,13 @@ namespace upc {
     window.resize(frameLen);
 
     switch (win_type) {
-    case HAMMING:
+   case HAMMING:
       /// \TODO Implement the Hamming window
-      break;
+      for (unsigned int n = 0; n < frameLen; ++n) {
+          window[n] = 0.54f - 0.46f *
+                    cos(2.0 * M_PI * n / (frameLen - 1));
+      }
+       break;
     case RECT:
     default:
       window.assign(frameLen, 1);
@@ -60,7 +64,7 @@ namespace upc {
     /// \TODO Implement a rule to decide whether the sound is voiced or not.
     /// * You can use the standard features (pot, r1norm, rmaxnorm),
     ///   or compute and use other ones.
-    if(rmaxnorm > 0.5){
+    if(rmaxnorm > this->rmaxnorm_threshold){
       return false;
     }
     return true;
